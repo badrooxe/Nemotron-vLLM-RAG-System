@@ -1,0 +1,17 @@
+[
+  {
+    "url": "https://fr.wikipedia.org/wiki/Rawbank",
+    "label": "https://fr.wikipedia.org/wiki/Rawbank",
+    "crawl_pdfs": false
+  },
+  {
+    "url": "https://rawbank.com/la-banque/gouvernance/",
+    "label": "https://rawbank.com/la-banque/gouvernance/",
+    "crawl_pdfs": true
+  },
+  {
+    "url": "https://rawbank.com/wp-content/uploads/2025/06/Rapport-Annuel-2024-FR.pdf",
+    "label": "https://rawbank.com/wp-content/uploads/2025/06/Rapport-Annuel-2024-FR.pdf",
+    "crawl_pdfs": false
+  }
+]

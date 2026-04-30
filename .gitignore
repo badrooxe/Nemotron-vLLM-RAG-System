@@ -1,0 +1,61 @@
+# =============================================================================
+# NVIDIA Nemotron RAG — .gitignore
+# =============================================================================
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Node/Frontend
+node_modules/
+
+# Runtime data
+data/
+qdrant_storage/
+staging/
+scratch/
+
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.whl
+
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Model weights cache (huge — use download_models.sh to fetch)
+models/
+*.safetensors
+*.bin
+*.pt
+*.ckpt

@@ -1,0 +1,51 @@
+# =============================================================================
+# NVIDIA Nemotron RAG System — Python Dependencies
+# =============================================================================
+# Install with: pip install -r requirements.txt
+# Requires Python 3.11+, CUDA 12.x (for vllm), Linux (for vllm)
+# =============================================================================
+
+# --- Web framework ---
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+websockets>=12.0
+httpx>=0.27.0
+python-multipart>=0.0.9
+
+# --- OpenAI-compatible client (for vLLM local + NVIDIA API Catalog) ---
+openai>=1.35.0
+
+# --- Vector database ---
+qdrant-client>=1.9.0
+
+# --- Web crawling ---
+# crawl4ai>=0.3.0
+lxml>=6.0
+
+# --- PDF extraction ---
+pypdf>=4.0.0
+pdfplumber>=0.11.0
+pdf2image>=1.17.0
+
+# --- Image processing ---
+Pillow>=10.0.0
+
+# --- Tokenisation ---
+tiktoken>=0.7.0
+
+# --- Embeddings & reranking (CPU) ---
+sentence-transformers>=3.0.0
+transformers>=4.45.0
+torch>=2.3.0
+torchvision>=0.18.0
+
+# --- LLM inference (GPU, Linux only) ---
+vllm>=0.10.1 ; sys_platform == "linux"
+
+# --- Conversation persistence ---
+aiosqlite>=0.20.0
+sqlalchemy>=2.0.0
+
+# --- Environment & utilities ---
+python-dotenv>=1.0.0
+tqdm>=4.66.0
